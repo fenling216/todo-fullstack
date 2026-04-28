@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>待办事项</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="todo-panel">
+      <h1>待办事项</h1>
+
+      <form id="todo-form" class="todo-form">
+        <input id="todo-input" type="text" placeholder="输入新的任务" autocomplete="off">
+        <button type="submit">添加</button>
+      </form>
+
+      <p id="message" class="message"></p>
+
+      <ul id="todo-list" class="todo-list"></ul>
+
+      <footer class="actions">
+        <span id="todo-count">0 个任务</span>
+        <button id="clear-completed" type="button">清空已完成</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
